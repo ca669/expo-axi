@@ -1,6 +1,6 @@
 {
     "name": "expo-axi",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Expo and EAS CLI for agents - project config, doctor, dependency checks, prebuild, EAS builds and log error extraction, OTA updates, channels, branches, submissions, and env metadata, with previewed writes (--confirm).",
     "type": "module",
     "license": "MIT",
