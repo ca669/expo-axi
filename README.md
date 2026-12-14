@@ -80,3 +80,8 @@ npm run check
 ```
 
 MIT licensed. Copyright (c) 2026 Pascal Misler.
+
+## Other AXI tools
+
+- [`stackit-axi`](https://github.com/ca669/stackit-axi): StackIT Cloud CLI for agents (projects, servers, volumes, networks, public IPs, security groups, SKE, PostgreSQL Flex, DNS, Object Storage, and Secrets Manager metadata, with `--confirm` write previews)
+- [`mariadb-axi`](https://github.com/ca669/mariadb-axi): Read-only MariaDB CLI for agents, plus `mariadb-rw-axi` (write-capable MariaDB CLI for agents, loopback hosts only)
